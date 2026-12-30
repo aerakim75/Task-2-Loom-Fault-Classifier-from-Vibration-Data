@@ -11,9 +11,13 @@ The dataset contains synthetic vibration recordings from 24 looms across three h
 Results
 
 Validation method| Macro-F1 (mean ± spread)
+
 Baseline| 0.191 ± 0.002
+
 Scheme A: Stratified 5-fold| 0.959 ± 0.016
+
 Scheme B: Loom-wise GroupKFold| 0.782 ± 0.115
+
 
 Scheme B is the more realistic estimate because recordings from the same loom are kept together. Scheme A can produce overly optimistic results because recordings from the same loom may appear in both training and validation sets.
 
