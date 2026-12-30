@@ -1,0 +1,26 @@
+# Cleaning log
+
+- IGNORED wav/lv_0225.wav: no row in CSV.
+- KEPT LV-0006: unlabelled; reserved for prediction.
+- KEPT LV-0008: unlabelled; reserved for prediction.
+- DROPPED LV-0009: signal almost flat.
+- DROPPED LV-0046: three or more consecutive saturated samples.
+- KEPT LV-0052: unlabelled; reserved for prediction.
+- KEPT LV-0058: unlabelled; reserved for prediction.
+- DROPPED LV-0076: three or more consecutive saturated samples.
+- KEPT LV-0104: unlabelled; reserved for prediction.
+- DROPPED LV-0121: three or more consecutive saturated samples.
+- DROPPED LV-0136: three or more consecutive saturated samples.
+- DROPPED LV-0141: signal almost flat.
+- DROPPED LV-0166: signal almost flat.
+- DROPPED LV-0176: three or more consecutive saturated samples.
+- KEPT LV-0180: unlabelled; reserved for prediction.
+- DROPPED LV-0184: signal almost flat.
+- DROPPED LV-0217: exact duplicate; earlier recording kept.
+- DROPPED LV-0218: exact duplicate; earlier recording kept.
+- DROPPED LV-0219: exact duplicate; earlier recording kept.
+- DROPPED LV-0220: exact duplicate; earlier recording kept.
+- DROPPED LV-0221: exact duplicate; earlier recording kept.
+- DROPPED LV-0222: exact duplicate; earlier recording kept.
+- DROPPED LV-0223: WAV file does not exist.
+- DROPPED LV-0224: WAV file does not exist.
